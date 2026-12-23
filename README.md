@@ -2,10 +2,10 @@
 
 Открытый трёхмерный мир для прогулок, строительства и программирования на блоках и Python. Можно играть одному или подключиться к миру учителя по локальной сети.
 
-**Скачать J-CRAFT 0.17.62**
+**Скачать J-CRAFT 0.17.63**
 
-- [Mac с Apple Silicon (M1 и новее)](https://github.com/user116RUS/J-CRAFT/releases/download/v0.17.62/J-CRAFT-0.17.62-Mac-arm64.zip) — распакуйте ZIP и откройте J-CRAFT.app.
-- [Windows 10/11 x64](https://github.com/user116RUS/J-CRAFT/releases/download/v0.17.62/J-CRAFT-0.17.62-Windows.zip) — извлеките весь архив и откройте J-CRAFT.exe внутри папки J-CRAFT.
+- [Mac с Apple Silicon (M1 и новее)](https://github.com/user116RUS/J-CRAFT/releases/download/v0.17.63/J-CRAFT-0.17.63-Mac-arm64.zip) — распакуйте ZIP и откройте J-CRAFT.app.
+- [Windows 10/11 x64](https://github.com/user116RUS/J-CRAFT/releases/download/v0.17.63/J-CRAFT-0.17.63-Windows.zip) — извлеките весь архив и откройте J-CRAFT.exe внутри папки J-CRAFT.
 
 Ученик начинает на берегу, доходит до Деревни работяг и помогает жителям программами: блоками или на Python. В уроках 1–10 по 20 заданий от простого к сложному. После урока 8 деревню ждёт бой с Тёмным големом: его броню снимает робот.
 
